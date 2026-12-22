@@ -1,0 +1,1115 @@
+{
+ "inicio": "2026-12-21",
+ "primeiroTreino": "2026-12-22",
+ "primeiroCheckin": "2026-12-28",
+ "academiaPodeFechar": [
+  "2026-12-25",
+  "2027-01-01"
+ ],
+ "aquecimento": {
+  "musculacao": "5 min de bike ou esteira e 2 séries leves do primeiro exercício.",
+  "circuito": "3 min de marcha no lugar e 10 agachamentos lentos."
+ },
+ "criterioAvanco": "**Só avança se** terminou todas as voltas com boa técnica e chegou à musculação do dia seguinte sem dor forte nas pernas. Se não, repete as 2 semanas.",
+ "regras": [
+  "**Aquecimento:** 5 min de bike ou esteira e 2 séries leves do primeiro exercício.",
+  "**RIR:** repetições que ainda sobravam ao parar. RIR 2 = dava para fazer mais 2 com boa técnica.",
+  "**Subir a carga:** ao fazer o topo da faixa em todas as séries, com o RIR da semana. Aumentar o mínimo possível e voltar para a base da faixa.",
+  "**Gráviton (barra fixa e paralelas):** mais peso na máquina = mais ajuda. Evoluir é diminuir esse peso.",
+  "**Técnica:** se piorar, encerrar a série.",
+  "**Dia ruim** (sono curto, pernas muito doloridas): trocar o circuito por 30 min de caminhada.",
+  "**Parar e procurar um médico** em caso de dor no peito, tontura forte ou falta de ar fora do normal."
+ ],
+ "semana": [
+  {
+   "dia": "Segunda",
+   "atividade": "Treino 1",
+   "treino": "treino-1",
+   "horario": "18:30",
+   "duracao": "50–60 min"
+  },
+  {
+   "dia": "Terça",
+   "atividade": "Circuito",
+   "treino": "circuito",
+   "horario": "18:30",
+   "duracao": "15–20 min"
+  },
+  {
+   "dia": "Quarta",
+   "atividade": "Treino 2",
+   "treino": "treino-2",
+   "horario": "18:30",
+   "duracao": "50–60 min"
+  },
+  {
+   "dia": "Quinta",
+   "atividade": "Circuito",
+   "treino": "circuito",
+   "horario": "18:30",
+   "duracao": "15–20 min"
+  },
+  {
+   "dia": "Sexta",
+   "atividade": "Treino 3",
+   "treino": "treino-3",
+   "horario": "18:30",
+   "duracao": "50–60 min"
+  },
+  {
+   "dia": "Sábado",
+   "atividade": "Corrida leve, opcional",
+   "treino": null,
+   "horario": "livre",
+   "duracao": "30–40 min"
+  },
+  {
+   "dia": "Domingo",
+   "atividade": "Descanso",
+   "treino": null,
+   "horario": "",
+   "duracao": ""
+  }
+ ],
+ "semanaFase2": [
+  {
+   "dia": "Segunda",
+   "atividade": "Superior 1",
+   "treino": "superior-1"
+  },
+  {
+   "dia": "Terça",
+   "atividade": "Inferior 1",
+   "treino": "inferior-1"
+  },
+  {
+   "dia": "Quarta",
+   "atividade": "Corrida leve de 20–30 min",
+   "treino": null
+  },
+  {
+   "dia": "Quinta",
+   "atividade": "Superior 2",
+   "treino": "superior-2"
+  },
+  {
+   "dia": "Sexta",
+   "atividade": "Inferior 2",
+   "treino": "inferior-2"
+  },
+  {
+   "dia": "Sábado",
+   "atividade": "Circuito com 3 voltas, opcional",
+   "treino": null
+  },
+  {
+   "dia": "Domingo",
+   "atividade": "Descanso",
+   "treino": null
+  }
+ ],
+ "etapas": [
+  {
+   "semanas": "1–2",
+   "inicio": "2026-12-21",
+   "fim": "2027-01-03",
+   "voltasTerca": 2,
+   "voltasQuinta": 2,
+   "percentual": 40,
+   "prancha": 25,
+   "pranchaLateral": 20,
+   "rir": "3"
+  },
+  {
+   "semanas": "3–4",
+   "inicio": "2027-01-04",
+   "fim": "2027-01-17",
+   "voltasTerca": 3,
+   "voltasQuinta": 2,
+   "percentual": 50,
+   "prancha": 30,
+   "pranchaLateral": 25,
+   "rir": "2"
+  },
+  {
+   "semanas": "5–6",
+   "inicio": "2027-01-18",
+   "fim": "2027-01-31",
+   "voltasTerca": 3,
+   "voltasQuinta": 3,
+   "percentual": 60,
+   "prancha": 35,
+   "pranchaLateral": 30,
+   "rir": "2"
+  },
+  {
+   "semanas": "7–8",
+   "inicio": "2027-02-01",
+   "fim": "2027-02-14",
+   "voltasTerca": 4,
+   "voltasQuinta": 3,
+   "percentual": 70,
+   "prancha": 40,
+   "pranchaLateral": 35,
+   "rir": "2"
+  },
+  {
+   "semanas": "9–10",
+   "inicio": "2027-02-15",
+   "fim": "2027-02-28",
+   "voltasTerca": 4,
+   "voltasQuinta": 4,
+   "percentual": 80,
+   "prancha": 45,
+   "pranchaLateral": 40,
+   "rir": "1–2"
+  },
+  {
+   "semanas": "11–12",
+   "inicio": "2027-03-01",
+   "fim": "2027-03-14",
+   "voltasTerca": 5,
+   "voltasQuinta": 4,
+   "percentual": 90,
+   "prancha": 50,
+   "pranchaLateral": 50,
+   "rir": "1–2"
+  },
+  {
+   "semanas": "13+",
+   "inicio": "2027-03-15",
+   "fim": null,
+   "voltasTerca": 5,
+   "voltasQuinta": 5,
+   "percentual": 100,
+   "prancha": 60,
+   "pranchaLateral": 60,
+   "rir": "1–2"
+  }
+ ],
+ "treinos": {
+  "treino-1": {
+   "nome": "Treino 1",
+   "fase": 1,
+   "itens": [
+    {
+     "id": "barra-fixa",
+     "series": 3,
+     "reps": "6–10",
+     "descanso": 120
+    },
+    {
+     "id": "leg-press",
+     "series": 3,
+     "reps": "10–12",
+     "descanso": 120
+    },
+    {
+     "id": "supino-maquina",
+     "series": 3,
+     "reps": "8–12",
+     "descanso": 120
+    },
+    {
+     "id": "cadeira-flexora",
+     "series": 3,
+     "reps": "10–15",
+     "descanso": 90
+    },
+    {
+     "id": "elevacao-lateral",
+     "series": 2,
+     "reps": "12–15",
+     "alternarCom": "rosca-martelo"
+    },
+    {
+     "id": "rosca-martelo",
+     "series": 2,
+     "reps": "10–15",
+     "descanso": 60
+    }
+   ]
+  },
+  "treino-2": {
+   "nome": "Treino 2",
+   "fase": 1,
+   "itens": [
+    {
+     "id": "stiff",
+     "series": 3,
+     "reps": "8–10",
+     "descanso": 120
+    },
+    {
+     "id": "supino-inclinado",
+     "series": 3,
+     "reps": "8–12",
+     "descanso": 120
+    },
+    {
+     "id": "remada-baixa",
+     "series": 3,
+     "reps": "10–12",
+     "descanso": 90
+    },
+    {
+     "id": "cadeira-extensora",
+     "series": 2,
+     "reps": "10–15",
+     "descanso": 90
+    },
+    {
+     "id": "desenvolvimento",
+     "series": 2,
+     "reps": "8–12",
+     "descanso": 90
+    },
+    {
+     "id": "face-pull",
+     "series": 2,
+     "reps": "12–15",
+     "alternarCom": "triceps-frances"
+    },
+    {
+     "id": "triceps-frances",
+     "series": 2,
+     "reps": "10–15",
+     "descanso": 60
+    }
+   ]
+  },
+  "treino-3": {
+   "nome": "Treino 3",
+   "fase": 1,
+   "itens": [
+    {
+     "id": "hack",
+     "series": 3,
+     "reps": "8–12",
+     "descanso": 120
+    },
+    {
+     "id": "paralelas",
+     "series": 3,
+     "reps": "6–10",
+     "descanso": 120
+    },
+    {
+     "id": "remada-maquina",
+     "series": 3,
+     "reps": "8–12",
+     "descanso": 90
+    },
+    {
+     "id": "elevacao-pelvica",
+     "series": 3,
+     "reps": "8–12",
+     "descanso": 90
+    },
+    {
+     "id": "elevacao-lateral",
+     "series": 2,
+     "reps": "12–15",
+     "alternarCom": "rosca-direta"
+    },
+    {
+     "id": "rosca-direta",
+     "series": 2,
+     "reps": "10–15",
+     "descanso": 60
+    },
+    {
+     "id": "panturrilha",
+     "series": 2,
+     "reps": "10–15",
+     "descanso": 60
+    }
+   ]
+  },
+  "circuito": {
+   "nome": "Circuito",
+   "fase": 1,
+   "volta": [
+    {
+     "id": "agachamento-livre",
+     "porVolta": "20"
+    },
+    {
+     "id": "abdominal-curto",
+     "porVolta": "6"
+    },
+    {
+     "id": "avanco",
+     "porVolta": "4 por perna"
+    },
+    {
+     "id": "burpee",
+     "porVolta": "3"
+    }
+   ],
+   "descansoVolta": 90,
+   "final": [
+    "prancha",
+    "prancha-lateral"
+   ]
+  },
+  "superior-1": {
+   "nome": "Superior 1",
+   "fase": 2,
+   "itens": [
+    {
+     "id": "supino-reto",
+     "series": 4,
+     "reps": "6–10",
+     "descanso": 120
+    },
+    {
+     "id": "barra-fixa",
+     "nota": "livre ou no gráviton",
+     "series": 4,
+     "reps": "6–10",
+     "descanso": 120
+    },
+    {
+     "id": "desenvolvimento",
+     "series": 3,
+     "reps": "8–12",
+     "descanso": 90
+    },
+    {
+     "id": "remada-baixa",
+     "series": 3,
+     "reps": "8–12",
+     "descanso": 90
+    },
+    {
+     "id": "elevacao-lateral",
+     "series": 3,
+     "reps": "12–15",
+     "descanso": 60
+    },
+    {
+     "id": "rosca-direta",
+     "series": 2,
+     "reps": "10–15",
+     "alternarCom": "triceps-corda"
+    },
+    {
+     "id": "triceps-corda",
+     "series": 2,
+     "reps": "10–15",
+     "descanso": 60
+    }
+   ]
+  },
+  "inferior-1": {
+   "nome": "Inferior 1",
+   "fase": 2,
+   "itens": [
+    {
+     "id": "hack",
+     "series": 4,
+     "reps": "6–10",
+     "descanso": 120
+    },
+    {
+     "id": "stiff",
+     "series": 3,
+     "reps": "8–10",
+     "descanso": 120
+    },
+    {
+     "id": "cadeira-extensora",
+     "series": 3,
+     "reps": "10–15",
+     "descanso": 90
+    },
+    {
+     "id": "mesa-flexora",
+     "series": 3,
+     "reps": "10–15",
+     "descanso": 90
+    },
+    {
+     "id": "panturrilha",
+     "series": 4,
+     "reps": "10–15",
+     "descanso": 60
+    },
+    {
+     "id": "abdominal-polia",
+     "series": 3,
+     "reps": "10–15",
+     "descanso": 60
+    }
+   ]
+  },
+  "superior-2": {
+   "nome": "Superior 2",
+   "fase": 2,
+   "itens": [
+    {
+     "id": "supino-inclinado",
+     "series": 4,
+     "reps": "8–12",
+     "descanso": 120
+    },
+    {
+     "id": "remada-maquina",
+     "series": 4,
+     "reps": "8–12",
+     "descanso": 90
+    },
+    {
+     "id": "paralelas",
+     "nota": "livres ou no gráviton",
+     "series": 3,
+     "reps": "6–10",
+     "descanso": 120
+    },
+    {
+     "id": "puxada-frontal",
+     "series": 3,
+     "reps": "10–12",
+     "descanso": 90
+    },
+    {
+     "id": "elevacao-lateral",
+     "series": 3,
+     "reps": "12–15",
+     "descanso": 60
+    },
+    {
+     "id": "face-pull",
+     "series": 2,
+     "reps": "12–15",
+     "alternarCom": "rosca-martelo"
+    },
+    {
+     "id": "rosca-martelo",
+     "series": 2,
+     "reps": "10–15",
+     "descanso": 60
+    }
+   ]
+  },
+  "inferior-2": {
+   "nome": "Inferior 2",
+   "fase": 2,
+   "itens": [
+    {
+     "id": "leg-press",
+     "series": 4,
+     "reps": "10–12",
+     "descanso": 120
+    },
+    {
+     "id": "elevacao-pelvica",
+     "series": 3,
+     "reps": "8–12",
+     "descanso": 90
+    },
+    {
+     "id": "avanco",
+     "nota": "segurando halteres",
+     "series": 3,
+     "reps": "8–10 por perna",
+     "descanso": 90
+    },
+    {
+     "id": "cadeira-flexora",
+     "series": 3,
+     "reps": "10–15",
+     "descanso": 90
+    },
+    {
+     "id": "panturrilha",
+     "series": 3,
+     "reps": "10–15",
+     "descanso": 60
+    },
+    {
+     "id": "elevacao-pernas",
+     "series": 3,
+     "reps": "10–15",
+     "descanso": 60
+    }
+   ]
+  }
+ },
+ "dieta": {
+  "metas": [
+   [
+    "Calorias",
+    "~2.350 kcal"
+   ],
+   [
+    "Proteína",
+    "170–190 g"
+   ],
+   [
+    "Gordura",
+    "65–80 g"
+   ],
+   [
+    "Carboidrato",
+    "240–270 g"
+   ],
+   [
+    "Fibras",
+    "30–40 g"
+   ],
+   [
+    "Água",
+    "3–3,5 L"
+   ]
+  ],
+  "refeicoes": [
+   {
+    "nome": "Café da manhã",
+    "comer": "3 ovos, 2 fatias de pão integral, 1 fruta, café com 200 ml de leite",
+    "proteina": "~32 g",
+    "calorias": "~540"
+   },
+   {
+    "nome": "Almoço",
+    "comer": "150 g de peixe, 200 g de arroz, 1 concha de feijão, salada, 1 colher de azeite",
+    "proteina": "~40 g",
+    "calorias": "~600"
+   },
+   {
+    "nome": "Pré-treino, 17h",
+    "comer": "Iogurte natural, 1 dose de whey, 30 g de aveia, 1 banana",
+    "proteina": "~36 g",
+    "calorias": "~400"
+   },
+   {
+    "nome": "Jantar",
+    "comer": "150 g de salmão ou tilápia, 200 g de batata ou mandioca, legumes, 1 colher de azeite",
+    "proteina": "~37 g",
+    "calorias": "~540"
+   },
+   {
+    "nome": "Ceia",
+    "comer": "1 lata de atum ou sardinha com 2 torradas",
+    "proteina": "~29 g",
+    "calorias": "~200"
+   }
+  ],
+  "total": {
+   "proteina": "~174 g",
+   "calorias": "~2.280"
+  },
+  "notas": [
+   "**Peixes:** preferir sardinha, tilápia, salmão e merluza. Atum só algumas vezes por semana, por causa do mercúrio.",
+   "**Dia sem peixe:** 3 ovos com 100 g de cottage, ou 1 dose de whey com 170 g de iogurte. Cada opção dá cerca de 30 g de proteína.",
+   "Os valores são estimativas e não substituem um nutricionista."
+  ]
+ },
+ "acompanhamento": {
+  "ajustes": [
+   [
+    "Perdendo 0,5 a 0,8 kg por semana",
+    "Manter tudo"
+   ],
+   [
+    "Menos de 0,3 kg, sem a cintura baixar",
+    "Cortar 150–200 kcal ou somar 2.000 passos por dia"
+   ],
+   [
+    "Mais de 1 kg, depois das 2 primeiras semanas",
+    "Somar 150–200 kcal"
+   ],
+   [
+    "Cansaço forte, treinos piorando ou sono ruim",
+    "Comer na manutenção, ~2.850 kcal, por 1 semana"
+   ]
+  ],
+  "sinais": [
+   {
+    "texto": "A parte de cima do abdômen aparece sem contrair"
+   },
+   {
+    "meta": true
+   },
+   {
+    "texto": "Cintura parada por 3 a 4 semanas, mesmo seguindo o plano"
+   },
+   {
+    "texto": "Dieta pesada: fome constante, treinos piorando, sono ruim"
+   }
+  ],
+  "passos": "8.000 a 10.000"
+ },
+ "fase2": {
+  "previsao": "Prevista para junho a agosto de 2027. Meta de ganhar 0,2 a 0,4 kg por semana.",
+  "tresVezes": "Se só der para treinar 3 vezes: manter os treinos da Fase 1 e somar 1 série nos quatro primeiros exercícios de cada um.",
+  "comida": [
+   "Cerca de 2.950 kcal, 160–170 g de proteína, 75–90 g de gordura e 370–400 g de carboidrato. Refazer a conta no dia da troca.",
+   "Antes de aumentar a comida, passar 2 semanas na manutenção, perto de 2.700 kcal."
+  ],
+  "periodos": [
+   [
+    "Semanas 1–2",
+    "1 série a menos por exercício, RIR 3, comida na manutenção"
+   ],
+   [
+    "Semanas 3–8",
+    "Séries completas, RIR 2, +250 kcal"
+   ],
+   [
+    "Semana 9",
+    "Leve: metade das séries, mesma carga"
+   ],
+   [
+    "Semanas 10 em diante",
+    "RIR 1–2, com uma semana leve a cada 8"
+   ]
+  ],
+  "ajustes": [
+   [
+    "Ganhando 0,2 a 0,4 kg por semana",
+    "Manter tudo"
+   ],
+   [
+    "Menos de 0,2 kg",
+    "Somar 100–150 kcal"
+   ],
+   [
+    "Mais de 0,5 kg",
+    "Cortar 150–200 kcal"
+   ],
+   [
+    "Peso sobe, mas as cargas não",
+    "Revisar sono, técnica e proteína"
+   ]
+  ],
+  "corte": "**Corte final:** depois de 8 a 12 meses, ou se a cintura subir mais de 5 cm. De 6 a 10 semanas com 400 a 500 kcal abaixo da manutenção, mesmos treinos e 2 circuitos por semana, até 10–12% de gordura."
+ },
+ "exercicios": [
+  {
+   "id": "barra-fixa",
+   "nome": "Barra fixa no gráviton",
+   "videoId": "O3ttwPKiuSk",
+   "videoTitulo": "Fast Fit - Barra fixa no gráviton pegada aberta",
+   "videoCanal": "Panobianco Academia",
+   "musculos": [
+    "costas",
+    "bíceps"
+   ],
+   "comoFazer": "Joelhos no apoio, peito aberto. Puxe os cotovelos para baixo até o queixo chegar à barra e desça devagar.",
+   "erroComum": "Subir com impulso ou encolher os ombros",
+   "fase": 1
+  },
+  {
+   "id": "leg-press",
+   "nome": "Leg press 45°",
+   "videoId": "waAxlYvtCcI",
+   "videoTitulo": "Exercício Leg Press 45° -  Execução Correta",
+   "videoCanal": "Treino Mestre",
+   "musculos": [
+    "quadríceps",
+    "glúteos"
+   ],
+   "comoFazer": "Pés na largura dos ombros. Desça até onde a lombar continuar apoiada e empurre com o pé inteiro.",
+   "erroComum": "Tirar o quadril do banco ou travar os joelhos",
+   "fase": 1
+  },
+  {
+   "id": "supino-maquina",
+   "nome": "Supino na máquina",
+   "videoId": "qmSOsrheLEg",
+   "videoTitulo": "Supino na máquina",
+   "videoCanal": "FISIculturismo.com.br",
+   "musculos": [
+    "peito",
+    "tríceps",
+    "ombros"
+   ],
+   "comoFazer": "Pegadores na linha do meio do peito, costas apoiadas. Empurre e volte com controle.",
+   "erroComum": "Banco baixo demais, com os ombros subindo",
+   "fase": 1
+  },
+  {
+   "id": "cadeira-flexora",
+   "nome": "Cadeira flexora",
+   "videoId": "CHsaztLSSrc",
+   "videoTitulo": "Como Fazer CADEIRA FLEXORA| Passo a Passo na Academia",
+   "videoCanal": "Level 7 - Consciência em expansão",
+   "musculos": [
+    "posterior de coxa"
+   ],
+   "comoFazer": "Joelho alinhado ao eixo da máquina. Dobre até o fim e volte em 2 a 3 s.",
+   "erroComum": "Soltar o peso na volta",
+   "fase": 1
+  },
+  {
+   "id": "elevacao-lateral",
+   "nome": "Elevação lateral com halteres",
+   "videoId": "QSNk4IdF4Qo",
+   "videoTitulo": "ELEVAÇÃO LATERAL COM HALTER (EM PÉ) - JEITO CERTO DE FAZER",
+   "videoCanal": "Miqueias Alves Personal",
+   "musculos": [
+    "ombros"
+   ],
+   "comoFazer": "Cotovelos levemente dobrados. Suba até a altura dos ombros e desça devagar.",
+   "erroComum": "Balançar o corpo com carga demais",
+   "fase": 1
+  },
+  {
+   "id": "rosca-martelo",
+   "nome": "Rosca martelo",
+   "videoId": "ZiasEcCg0wg",
+   "videoTitulo": "Fast Fit - Rosca martelo com halteres",
+   "videoCanal": "Panobianco Academia",
+   "musculos": [
+    "bíceps",
+    "antebraço"
+   ],
+   "comoFazer": "Palmas voltadas para o corpo, cotovelos parados ao lado do tronco.",
+   "erroComum": "Levar os cotovelos para a frente",
+   "fase": 1
+  },
+  {
+   "id": "stiff",
+   "nome": "Stiff com halteres",
+   "videoId": "601YoPL6y6E",
+   "videoTitulo": "Stiff com halteres",
+   "videoCanal": "FISIculturismo.com.br",
+   "musculos": [
+    "posterior de coxa",
+    "glúteos"
+   ],
+   "comoFazer": "Joelhos levemente dobrados. Empurre o quadril para trás com a coluna reta e os halteres perto das pernas.",
+   "erroComum": "Arredondar as costas",
+   "fase": 1
+  },
+  {
+   "id": "supino-inclinado",
+   "nome": "Supino inclinado com halteres",
+   "videoId": "G-i3jMIbDmo",
+   "videoTitulo": "Supino inclinado com halteres: Execução correta e músculos solicitados",
+   "videoCanal": "Treino Mestre",
+   "musculos": [
+    "peito superior",
+    "ombros",
+    "tríceps"
+   ],
+   "comoFazer": "Banco a cerca de 30°, escápulas juntas. Desça até a linha do peito e suba sem bater os halteres.",
+   "erroComum": "Abrir os cotovelos a 90°",
+   "fase": 1
+  },
+  {
+   "id": "remada-baixa",
+   "nome": "Remada baixa com triângulo",
+   "videoId": "2YebbYuuBJQ",
+   "videoTitulo": "Remada baixa com triângulo - Como fazer e postura correta",
+   "videoCanal": "Treino Mestre",
+   "musculos": [
+    "costas",
+    "bíceps"
+   ],
+   "comoFazer": "Tronco firme. Puxe até o abdômen juntando as escápulas.",
+   "erroComum": "Jogar o tronco para trás",
+   "fase": 1
+  },
+  {
+   "id": "cadeira-extensora",
+   "nome": "Cadeira extensora",
+   "videoId": "pJZXbaF-MCM",
+   "videoTitulo": "Cadeira Extensora: Como fazer, Dicas e Cuidados",
+   "videoCanal": "Treino Mestre",
+   "musculos": [
+    "quadríceps"
+   ],
+   "comoFazer": "Joelho no eixo da máquina. Estenda, segure 1 s e desça devagar.",
+   "erroComum": "Chutar o peso com impulso",
+   "fase": 1
+  },
+  {
+   "id": "desenvolvimento",
+   "nome": "Desenvolvimento com halteres sentado",
+   "videoId": "0uB7PH3oFVo",
+   "videoTitulo": "DESENVOLVIMENTO COM HALTERES SENTADO - APRENDA O PASSO A PASSO DE COMO FAZER",
+   "videoCanal": "Miqueias Alves Personal",
+   "musculos": [
+    "ombros",
+    "tríceps"
+   ],
+   "comoFazer": "Costas apoiadas. Suba da altura das orelhas até quase estender os braços.",
+   "erroComum": "Arquear a lombar",
+   "fase": 1
+  },
+  {
+   "id": "face-pull",
+   "nome": "Face pull na polia",
+   "videoId": "YxQivR_kljk",
+   "videoTitulo": "Face Pull Corda na Polia",
+   "videoCanal": "Matheus Choque",
+   "musculos": [
+    "ombro posterior",
+    "trapézio"
+   ],
+   "comoFazer": "Corda na altura do rosto. Puxe em direção à testa, abrindo os cotovelos.",
+   "erroComum": "Usar carga demais e puxar com o corpo",
+   "fase": 1
+  },
+  {
+   "id": "triceps-frances",
+   "nome": "Tríceps francês na polia com corda",
+   "videoId": "lkEoFfNyzkk",
+   "videoTitulo": "Tríceps Francês corda (polia): Variações e como fazer e ter mais resultados!",
+   "videoCanal": "Treino Mestre",
+   "musculos": [
+    "tríceps"
+   ],
+   "comoFazer": "Cotovelos apontados para a frente e parados. Estenda os braços acima ou à frente da cabeça.",
+   "erroComum": "Abrir os cotovelos",
+   "fase": 1
+  },
+  {
+   "id": "hack",
+   "nome": "Agachamento no hack",
+   "videoId": "Whp712OHPl8",
+   "videoTitulo": "Hack Machine - Execução Correta e Cuidados",
+   "videoCanal": "Treino Mestre",
+   "musculos": [
+    "quadríceps",
+    "glúteos"
+   ],
+   "comoFazer": "Costas e quadril apoiados. Desça até a coxa ficar paralela à plataforma e suba com o pé inteiro.",
+   "erroComum": "Joelhos caindo para dentro",
+   "fase": 1
+  },
+  {
+   "id": "paralelas",
+   "nome": "Paralelas no gráviton",
+   "videoId": "UuAzIgcI9hQ",
+   "videoTitulo": "Paralela no graviton",
+   "videoCanal": "Fitness Magazine Brasil",
+   "musculos": [
+    "peito",
+    "tríceps"
+   ],
+   "comoFazer": "Tronco levemente inclinado. Desça até o cotovelo chegar perto de 90°. Se o ombro incomodar, trocar por supino-maquina.",
+   "erroComum": "Descer demais e forçar o ombro",
+   "fase": 1
+  },
+  {
+   "id": "remada-maquina",
+   "nome": "Remada na máquina com peito apoiado",
+   "videoId": "r9sCNIBwjhI",
+   "videoTitulo": "Remada Fechada Máquina",
+   "videoCanal": "@seucursonline",
+   "musculos": [
+    "costas",
+    "bíceps"
+   ],
+   "comoFazer": "Peito no apoio. Puxe os cotovelos para trás e junte as escápulas.",
+   "erroComum": "Desencostar o peito",
+   "fase": 1
+  },
+  {
+   "id": "elevacao-pelvica",
+   "nome": "Elevação pélvica",
+   "videoId": "np35bxrQqRI",
+   "videoTitulo": "Elevação Pélvica: Como fazer e ter mais glúteos e posterior de coxas!",
+   "videoCanal": "Treino Mestre",
+   "musculos": [
+    "glúteos"
+   ],
+   "comoFazer": "Escápulas no banco, queixo baixo. Suba o quadril, contraia 1 s e desça.",
+   "erroComum": "Arquear a lombar no topo",
+   "fase": 1
+  },
+  {
+   "id": "rosca-direta",
+   "nome": "Rosca direta com halteres",
+   "videoId": "c__3LAiXYOk",
+   "videoTitulo": "ROSCA DIRETA HALTERES - O JEITO CERTO DE FAZER",
+   "videoCanal": "Miqueias Alves Personal",
+   "musculos": [
+    "bíceps"
+   ],
+   "comoFazer": "Palmas para cima, cotovelos fixos. Suba sem balançar e desça em 2 a 3 s.",
+   "erroComum": "Usar o impulso das costas",
+   "fase": 1
+  },
+  {
+   "id": "panturrilha",
+   "nome": "Panturrilha em pé na máquina",
+   "videoId": "qWHH0We_9r0",
+   "videoTitulo": "Panturrilha em pé na máquina",
+   "videoCanal": "FISIculturismo.com.br",
+   "musculos": [
+    "panturrilhas"
+   ],
+   "comoFazer": "Desça o calcanhar até alongar, suba o máximo e segure 1 s.",
+   "erroComum": "Repetições curtas e rápidas",
+   "fase": 1
+  },
+  {
+   "id": "agachamento-livre",
+   "nome": "Agachamento livre, peso do corpo",
+   "videoId": "umv7w9BgZbo",
+   "videoTitulo": "Como fazer o Agachamento Peso Corporal",
+   "videoCanal": "João Martins Personal Trainer",
+   "musculos": [
+    "quadríceps",
+    "glúteos"
+   ],
+   "comoFazer": "Pés na largura dos ombros. Quadril para trás e para baixo, peito aberto.",
+   "erroComum": "Tirar o calcanhar do chão",
+   "fase": 1
+  },
+  {
+   "id": "abdominal-curto",
+   "nome": "Abdominal curto",
+   "videoId": "w08qG9nQZ_Q",
+   "videoTitulo": "Como fazer abdominal supra no solo",
+   "videoCanal": "Lukas Rodrigues Treinador",
+   "musculos": [
+    "abdômen"
+   ],
+   "comoFazer": "Joelhos dobrados. Tire só as escápulas do chão, aproximando costelas e umbigo.",
+   "erroComum": "Puxar o pescoço",
+   "fase": 1
+  },
+  {
+   "id": "avanco",
+   "nome": "Avanço para trás",
+   "videoId": "TsYwauAPO1Y",
+   "videoTitulo": "Passada Reversa",
+   "videoCanal": "Profit Xp",
+   "musculos": [
+    "quadríceps",
+    "glúteos"
+   ],
+   "comoFazer": "Dê um passo para trás, desça na vertical e volte empurrando com a perna da frente.",
+   "erroComum": "Passo curto e tronco caindo",
+   "fase": 1
+  },
+  {
+   "id": "burpee",
+   "nome": "Burpee sem salto",
+   "videoId": "XmHDIalBGTU",
+   "videoTitulo": "Burpee sem salto (No jump burpee)",
+   "videoCanal": "Natan Tafarel Ribeiro",
+   "musculos": [
+    "corpo todo"
+   ],
+   "comoFazer": "Mãos no chão, leve um pé de cada vez para trás até a prancha, volte e fique em pé.",
+   "erroComum": "Deixar o quadril cair na prancha",
+   "fase": 1
+  },
+  {
+   "id": "prancha",
+   "nome": "Prancha",
+   "videoId": "OnVIGDpnMow",
+   "videoTitulo": "Prancha ou ponte isométrica abdominal: como fazer [certo!] e benefícios 🏋🏻‍♂️",
+   "videoCanal": "FISIculturismo.com.br",
+   "musculos": [
+    "abdômen",
+    "core"
+   ],
+   "comoFazer": "Cotovelos sob os ombros, corpo reto, glúteos contraídos.",
+   "erroComum": "Quadril alto demais ou caído",
+   "fase": 1
+  },
+  {
+   "id": "prancha-lateral",
+   "nome": "Prancha lateral",
+   "videoId": "A0RGKVDnUok",
+   "videoTitulo": "Prancha lateral (abdominal)",
+   "videoCanal": "FISIculturismo.com.br",
+   "musculos": [
+    "oblíquos",
+    "core"
+   ],
+   "comoFazer": "Cotovelo sob o ombro, corpo em linha reta, quadril alto.",
+   "erroComum": "Girar o tronco para a frente",
+   "fase": 1
+  },
+  {
+   "id": "supino-reto",
+   "nome": "Supino reto com halteres",
+   "videoId": "k3XrYKW3Lxs",
+   "videoTitulo": "Supino Reto com Halteres",
+   "videoCanal": "FISIculturismo.com.br",
+   "musculos": [
+    "peito",
+    "tríceps",
+    "ombros"
+   ],
+   "comoFazer": "Escápulas juntas, pés firmes. Desça até a linha do peito e suba com controle.",
+   "erroComum": "Tirar os ombros do banco",
+   "fase": 2
+  },
+  {
+   "id": "triceps-corda",
+   "nome": "Tríceps na polia com corda",
+   "videoId": "7le1JRUUagM",
+   "videoTitulo": "Tríceps na polia alta com corda: Execução e postura correta",
+   "videoCanal": "Treino Mestre",
+   "musculos": [
+    "tríceps"
+   ],
+   "comoFazer": "Cotovelos colados ao corpo. Empurre para baixo e abra a corda no fim.",
+   "erroComum": "Mexer os cotovelos",
+   "fase": 2
+  },
+  {
+   "id": "mesa-flexora",
+   "nome": "Mesa flexora",
+   "videoId": "8Nat6GRiEoc",
+   "videoTitulo": "Mesa Flexora - Como fazer corretamente e otimizar os resultados!",
+   "videoCanal": "Treino Mestre",
+   "musculos": [
+    "posterior de coxa"
+   ],
+   "comoFazer": "Quadril colado no banco. Dobre os joelhos e volte devagar.",
+   "erroComum": "Levantar o quadril",
+   "fase": 2
+  },
+  {
+   "id": "abdominal-polia",
+   "nome": "Abdominal na polia",
+   "videoId": "eB-LUPltCfM",
+   "videoTitulo": "Como fazer o abdominal na polia corretamente",
+   "videoCanal": "Fabião Pro",
+   "musculos": [
+    "abdômen"
+   ],
+   "comoFazer": "Quadril parado. Enrole o tronco levando as costelas ao quadril.",
+   "erroComum": "Puxar com os braços",
+   "fase": 2
+  },
+  {
+   "id": "puxada-frontal",
+   "nome": "Puxada frontal",
+   "videoId": "BOW9my4J_ek",
+   "videoTitulo": "Pulley frente: Puxada alta frontal com pegada aberta - Como fazer e postura",
+   "videoCanal": "Treino Mestre",
+   "musculos": [
+    "costas",
+    "bíceps"
+   ],
+   "comoFazer": "Puxe a barra até o alto do peito, com os cotovelos para baixo.",
+   "erroComum": "Balançar o tronco",
+   "fase": 2
+  },
+  {
+   "id": "elevacao-pernas",
+   "nome": "Elevação de pernas deitado",
+   "videoId": "oq4Xb_xI618",
+   "videoTitulo": "ABDOMINAL INFRA NO SOLO: MANEIRA CORRETA DE FAZER",
+   "videoCanal": "Miqueias Alves Personal",
+   "musculos": [
+    "abdômen"
+   ],
+   "comoFazer": "Lombar encostada no chão. Suba as pernas e desça até onde a lombar não descolar.",
+   "erroComum": "Descer demais e arquear a lombar",
+   "fase": 2
+  }
+ ]
+}

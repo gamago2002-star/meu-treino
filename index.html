@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Meu treino</title>
+<meta name="claude:search" content="App de treino em português, feito para o celular. Mostra o treino do dia, abre o vídeo e a técnica de cada exercício, marca séries, cargas e voltas, conta o descanso e reúne o check-in da semana, a dieta e a próxima fase. Visual com cores de anilhas de academia. Também: ficha de musculação, workout tracker, gym plan.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131517" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Treino">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="preload" href="fonte/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="tela"><p class="carregando">Carregando o treino…</p></main>
+<div id="timer" role="timer" hidden><span class="fase"></span><b class="tempo num"></b><button type="button">Pular</button></div>
+<nav id="abas" aria-label="Telas"></nav>
+<noscript><p class="carregando">Este app precisa de JavaScript ligado.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
