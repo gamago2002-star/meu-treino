@@ -1,6 +1,6 @@
 // Guarda o app no aparelho para abrir sem internet. Os vídeos sempre vêm do YouTube.
 // VERSAO e ARQUIVOS são escritos por `npm run versao`: rode antes de publicar.
-const VERSAO = 'treino-39eb3a682b05';
+const VERSAO = 'treino-3854a01c937b';
 const ARQUIVOS = ["./","app.js","comum.js","estilo.css","fonte/archivo.woff2","icones/icone-180.png","icones/icone-192.png","icones/icone-512.png","index.html","manifest.webmanifest","plano.js","registro.js","telas.js","timer.js","treinos.json"];
 
 self.addEventListener('install', ev => ev.waitUntil((async () => {
